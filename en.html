@@ -268,8 +268,8 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
 .hero .hbtn{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.hero .hbtn .btn{margin:0}
 .hero .cue{margin-top:26px}
 
-:root{--warn:max(64px,10vh)}
-@supports(height:10svh){:root{--warn:max(64px,10svh)}}
+:root{--warn:clamp(64px,10vh,110px)}
+@supports(height:10svh){:root{--warn:clamp(64px,10svh,110px)}}
 .warn{z-index:1000!important;letter-spacing:0!important;font-size:calc(var(--warn) * .56)!important;line-height:1;overflow:hidden}
 .warn span{display:inline-block!important;flex:0 0 auto!important;width:max-content!important;max-width:none!important;white-space:nowrap;transform-origin:center}
 .tg-md{padding-bottom:calc(var(--warn) + 2vh)!important}.tg-box{max-height:calc(96vh - var(--warn))!important}
@@ -318,7 +318,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
 .rgsum{font-size:12px;color:#5C6B64;margin:0 0 6px}
 .tst.hid{display:none}
 @media(max-width:760px){.rg{padding:4px 10px;font-size:12px;white-space:nowrap;flex:0 0 auto}.rgt{gap:4px;flex-wrap:nowrap;overflow-x:auto}.twbox{grid-template-columns:1fr}.twm{display:none;max-width:220px;margin:0 auto}.twbox.open .twm{display:block}.twtog{display:inline-block}}
-</style><style>#bar{scroll-margin-top:84px}</style><style>.tst.nowb::after{content:attr(data-now);position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9.5px;padding:1px 6px;border-radius:999px;background:#0E332D;color:#fff;white-space:nowrap}.rg.rgnow[aria-pressed="true"]{background:#0E332D;color:#fff}</style></head>
+</style><style>#bar{scroll-margin-top:84px}</style><style>.tst.nowb::after{content:attr(data-now);position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9.5px;padding:1px 6px;border-radius:999px;background:#0E332D;color:#fff;white-space:nowrap}.rg.rgnow[aria-pressed="true"]{background:#0E332D;color:#fff}</style><style>.warn.wrap span{white-space:normal!important;width:auto!important;max-width:92vw!important;text-align:center;font-size:.62em;line-height:1.25}</style></head>
 <body>
 
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT">
@@ -366,7 +366,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
   <h1><span class="hl">Taiwan</span> <span class="hl">Varec Gin</span></h1>
   <p class="claim">Native chlorella technology, now in a Taiwanese gin</p>
   <p class="lead">Drawing on the energy hidden between sea and land, we seal Taiwan's memory of mountains and ocean into every bottle.</p>
-  <div class="hbtn"><a class="btn" href="#range">Explore the four gins</a><a class="btn ghost" id="cta2" href="#find" data-a="Message Us|#find" data-b="Find Where to Taste & Buy|#venues">Message Us</a></div><p class="hsub"><a href="#trade">Bar, restaurant & distribution partners →</a></p>
+  <div class="hbtn"><a class="btn" href="#range">Explore the four gins</a><a class="btn ghost" id="cta2" href="#find" data-a="Message Us|#find" data-b="Find Where to Taste & Buy|#venues">Message Us</a></div><p class="hsub"><a href="#venues">Where to drink & buy bottles →</a>　<a href="#trade">Bar, restaurant & distribution partners →</a></p>
   <div class="cue">SCROLL</div>
  </div></div></div>
 </section>
@@ -575,7 +575,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
   <div class="tc rv"><b>03</b><h3>How to Reach Us</h3><p>Message us on LINE or Instagram with your venue name, location and how you'd like to work together (stocking, guest shift, collaboration or distribution), and we'll reply with pricing and details.</p></div>
  </div>
  <div class="tbtn"><a class="btn line" href="https://line.me/R/oaMessage/%40taiwanvarecgin/?Trade%20inquiry%0AVenue%3A%0ACity%3A%0AType%20%28stocking%20/%20tasting%20/%20guest%20shift%20/%20collab%20/%20distribution%29%3A" target="_blank" rel="noopener">Trade enquiries on LINE</a><a class="btn ig" href="https://ig.me/m/taiwanvarecgin" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg><span>Message on Instagram</span></a></div>
- <p class="tnote">This site does not sell online; we only accept trade and distribution enquiries.</p>
+ <p class="tnote">This site does not sell online; this section is for trade and distribution enquiries.</p>
 </div></section>
 
 <!-- 9 結尾 -->
@@ -643,7 +643,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!t.hidden)c
 var names={};[].forEach.call(document.querySelectorAll('.dots a[data-s]'),function(a){names[a.dataset.s]=a.querySelector('span').textContent});
 if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var k=en.target.dataset.s;if(names[k])cur.textContent=names[k];[].forEach.call(t.querySelectorAll('ol>li:not(.sub)>a'),function(x){x.classList.toggle('on',x.getAttribute('href')==='#'+k)})}})},{rootMargin:'-45% 0px -50% 0px'});
 [].forEach.call(document.querySelectorAll('section[data-s]'),function(s){io.observe(s)})})();</script>
-<script>(function(){var w=document.querySelector('.warn'),t=w&&w.querySelector('span');if(!t)return;var n=t.textContent.length;function fit(){t.style.transform='';t.style.letterSpacing='0px';var nat=t.getBoundingClientRect().width,av=w.clientWidth*.92;if(nat>av){t.style.transform='scaleX('+(av/nat).toFixed(4)+')'}else if(n>1){t.style.letterSpacing=((av-nat)/(n-1)).toFixed(2)+'px'}}fit();window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script><script>(function(){var ua=navigator.userAgent||'';var isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua);if(!isA&&!isI)return;
+<script>(function(){var w=document.querySelector('.warn'),t=w&&w.querySelector('span');if(!t)return;var n=t.textContent.length;function fit(){w.classList.remove('wrap');t.style.transform='';t.style.letterSpacing='0px';var nat=t.getBoundingClientRect().width,av=w.clientWidth*.92;if(!nat||!av)return;var r=av/nat;if(r<1){if(r>=.45)t.style.transform='scaleX('+r.toFixed(4)+')';else w.classList.add('wrap')}else if(n>1){t.style.letterSpacing=((av-nat)/(n-1)).toFixed(2)+'px'}}fit();window.addEventListener('resize',fit);window.addEventListener('orientationchange',function(){setTimeout(fit,300)});window.addEventListener('load',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script><script>(function(){var ua=navigator.userAgent||'';var isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua);if(!isA&&!isI)return;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="ig.me/m/taiwanvarecgin"],a[href*="instagram.com/taiwanvarecgin"]');if(!a)return;e.preventDefault();var web='https://www.instagram.com/taiwanvarecgin/';
 if(isA){location.href='intent://www.instagram.com/_u/taiwanvarecgin/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url='+encodeURIComponent(web)+';end';return}
 var t=Date.now();location.href='instagram://user?username=taiwanvarecgin';setTimeout(function(){if(!document.hidden&&Date.now()-t<2200)location.href=web},1500)},true)})();</script>

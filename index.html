@@ -268,8 +268,8 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
 .hero .hbtn{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.hero .hbtn .btn{margin:0}
 .hero .cue{margin-top:26px}
 
-:root{--warn:max(64px,10vh)}
-@supports(height:10svh){:root{--warn:max(64px,10svh)}}
+:root{--warn:clamp(64px,10vh,110px)}
+@supports(height:10svh){:root{--warn:clamp(64px,10svh,110px)}}
 .warn{z-index:1000!important;letter-spacing:0!important;font-size:calc(var(--warn) * .56)!important;line-height:1;overflow:hidden}
 .warn span{display:inline-block!important;flex:0 0 auto!important;width:max-content!important;max-width:none!important;white-space:nowrap;transform-origin:center}
 .tg-md{padding-bottom:calc(var(--warn) + 2vh)!important}.tg-box{max-height:calc(96vh - var(--warn))!important}
@@ -318,7 +318,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
 .rgsum{font-size:12px;color:#5C6B64;margin:0 0 6px}
 .tst.hid{display:none}
 @media(max-width:760px){.rg{padding:4px 10px;font-size:12px;white-space:nowrap;flex:0 0 auto}.rgt{gap:4px;flex-wrap:nowrap;overflow-x:auto}.twbox{grid-template-columns:1fr}.twm{display:none;max-width:220px;margin:0 auto}.twbox.open .twm{display:block}.twtog{display:inline-block}}
-</style><style>#bar{scroll-margin-top:84px}</style><style>.tst.nowb::after{content:attr(data-now);position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9.5px;padding:1px 6px;border-radius:999px;background:#0E332D;color:#fff;white-space:nowrap}.rg.rgnow[aria-pressed="true"]{background:#0E332D;color:#fff}</style></head>
+</style><style>#bar{scroll-margin-top:84px}</style><style>.tst.nowb::after{content:attr(data-now);position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9.5px;padding:1px 6px;border-radius:999px;background:#0E332D;color:#fff;white-space:nowrap}.rg.rgnow[aria-pressed="true"]{background:#0E332D;color:#fff}</style><style>.warn.wrap span{white-space:normal!important;width:auto!important;max-width:92vw!important;text-align:center;font-size:.62em;line-height:1.25}</style></head>
 <body>
 
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT">
@@ -366,7 +366,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
   <h1><span class="hl">台灣原生</span><span class="hl">藻琴酒</span></h1>
   <p class="claim">台灣原生小球藻技轉台灣地酒</p>
   <p class="lead">深掘潛藏於海洋與土地間的能量，將台灣的山海記憶封存於每一瓶藻琴酒之中。</p>
-  <div class="hbtn"><a class="btn" href="#range">探索四款酒款</a><a class="btn ghost" id="cta2" href="#find" data-a="私訊洽詢|#find" data-b="查詢品飲與購酒據點|#venues">私訊洽詢</a></div><p class="hsub"><a href="#trade">酒吧／餐飲／經銷合作 →</a></p>
+  <div class="hbtn"><a class="btn" href="#range">探索四款酒款</a><a class="btn ghost" id="cta2" href="#find" data-a="私訊洽詢|#find" data-b="查詢品飲與購酒據點|#venues">私訊洽詢</a></div><p class="hsub"><a href="#venues">去哪裡喝・買瓶裝 →</a>　<a href="#trade">酒吧／餐飲／經銷合作 →</a></p>
   <div class="cue">SCROLL</div>
  </div></div></div>
 </section>
@@ -575,7 +575,7 @@ footer .soc{display:flex;gap:14px}footer .soc a{color:inherit;opacity:.75}footer
   <div class="tc rv"><b>03</b><h3>怎麼聯絡</h3><p>用 LINE 或 Instagram 私訊，寫上店名、地區、想合作的方式（進貨、客座、聯名或經銷），我們會回覆報價與合作細節。</p></div>
  </div>
  <div class="tbtn"><a class="btn line" href="https://line.me/R/oaMessage/%40taiwanvarecgin/?%E5%BA%97%E5%AE%B6%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2%0A%E5%BA%97%E5%90%8D%EF%BC%9A%0A%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E5%90%88%E4%BD%9C%E6%96%B9%E5%BC%8F%EF%BC%88%E9%80%B2%E8%B2%A8%EF%BC%8F%E8%A9%A6%E9%A3%B2%EF%BC%8F%E5%AE%A2%E5%BA%A7%EF%BC%8F%E8%81%AF%E5%90%8D%EF%BC%8F%E7%B6%93%E9%8A%B7%EF%BC%89%EF%BC%9A" target="_blank" rel="noopener">LINE 洽詢經銷合作</a><a class="btn ig" href="https://ig.me/m/taiwanvarecgin" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg><span>Instagram 私訊</span></a></div>
- <p class="tnote">本站不提供線上購買，僅受理店家與經銷合作洽詢。</p>
+ <p class="tnote">本站不提供線上購買；此處為店家與經銷合作窗口。</p>
 </div></section>
 
 <!-- 9 結尾 -->
@@ -643,7 +643,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!t.hidden)c
 var names={};[].forEach.call(document.querySelectorAll('.dots a[data-s]'),function(a){names[a.dataset.s]=a.querySelector('span').textContent});
 if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var k=en.target.dataset.s;if(names[k])cur.textContent=names[k];[].forEach.call(t.querySelectorAll('ol>li:not(.sub)>a'),function(x){x.classList.toggle('on',x.getAttribute('href')==='#'+k)})}})},{rootMargin:'-45% 0px -50% 0px'});
 [].forEach.call(document.querySelectorAll('section[data-s]'),function(s){io.observe(s)})})();</script>
-<script>(function(){var w=document.querySelector('.warn'),t=w&&w.querySelector('span');if(!t)return;var n=t.textContent.length;function fit(){t.style.transform='';t.style.letterSpacing='0px';var nat=t.getBoundingClientRect().width,av=w.clientWidth*.92;if(nat>av){t.style.transform='scaleX('+(av/nat).toFixed(4)+')'}else if(n>1){t.style.letterSpacing=((av-nat)/(n-1)).toFixed(2)+'px'}}fit();window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script><script>(function(){var ua=navigator.userAgent||'';var isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua);if(!isA&&!isI)return;
+<script>(function(){var w=document.querySelector('.warn'),t=w&&w.querySelector('span');if(!t)return;var n=t.textContent.length;function fit(){w.classList.remove('wrap');t.style.transform='';t.style.letterSpacing='0px';var nat=t.getBoundingClientRect().width,av=w.clientWidth*.92;if(!nat||!av)return;var r=av/nat;if(r<1){if(r>=.45)t.style.transform='scaleX('+r.toFixed(4)+')';else w.classList.add('wrap')}else if(n>1){t.style.letterSpacing=((av-nat)/(n-1)).toFixed(2)+'px'}}fit();window.addEventListener('resize',fit);window.addEventListener('orientationchange',function(){setTimeout(fit,300)});window.addEventListener('load',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script><script>(function(){var ua=navigator.userAgent||'';var isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua);if(!isA&&!isI)return;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="ig.me/m/taiwanvarecgin"],a[href*="instagram.com/taiwanvarecgin"]');if(!a)return;e.preventDefault();var web='https://www.instagram.com/taiwanvarecgin/';
 if(isA){location.href='intent://www.instagram.com/_u/taiwanvarecgin/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url='+encodeURIComponent(web)+';end';return}
 var t=Date.now();location.href='instagram://user?username=taiwanvarecgin';setTimeout(function(){if(!document.hidden&&Date.now()-t<2200)location.href=web},1500)},true)})();</script>
