@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.varecgin.com/press.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.varecgin.com/where-to-buy.html</loc>
@@ -109,5 +109,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.varecgin.com/events.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.varecgin.com/events-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.varecgin.com/events.html"/>
+  </url>
+  <url>
+    <loc>https://www.varecgin.com/guide/how-to-choose-taiwan-gin.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.varecgin.com/guide/what-is-seaweed-gin.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.varecgin.com/guide/how-to-drink-gin-neat.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.varecgin.com/about/award.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
