@@ -1,0 +1,28 @@
+/* 藻琴酒官網 統一字級與字色｜依《字體規範 v1.2》Section 06/09、《色彩規範 v2.3》｜2026-12-20
+   全站每頁最後載入，任何頁面的標題、內文、小字都以這裡為準。要改字級只改這一檔。 */
+:root{
+  --t-ink:#0E332D;   /* 深海森林綠：淺底標題 */
+  --t-body:#2C2D2D;  /* 炭黑：內文 */
+  --t-moss:#3E5A46;  /* 森林藻綠：眉標、手寫註解 */
+  --t-ivory:#F6F5F0; /* 象牙白：深底文字 */
+  --t-h1:clamp(32px, calc(23.09px + 2.286vw), 56px); --t-h2:clamp(26px, calc(20.06px + 1.524vw), 42px); --t-h3:clamp(20px, calc(17.77px + 0.571vw), 26px); --t-h4:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-body-size:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-cap:clamp(13px, calc(12.63px + 0.095vw), 14px); --t-eyebrow:clamp(13px, calc(12.63px + 0.095vw), 14px);
+}
+/* 字級隨螢幕寬度等比例放大：手機 390px 到電腦 1440px 之間線性變化，各層級比例固定 */
+body{font-family:"Noto Sans TC",sans-serif}
+h1,h2.h1l{font-family:"Noto Serif TC",serif!important;font-size:var(--t-h1)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.35!important}
+h2:not(.h1l){font-family:"Noto Serif TC",serif!important;font-size:var(--t-h2)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.4!important}
+h3.faqh{font-family:"Noto Serif TC",serif!important;font-size:var(--t-h2)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.4!important}
+h3:not(.faqh){font-family:"Noto Serif TC",serif!important;font-size:var(--t-h3)!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.5!important}
+h4{font-family:"Noto Sans TC",sans-serif!important;font-size:var(--t-h4)!important;font-weight:700!important;letter-spacing:.02em!important;line-height:1.6!important}
+main p,main li,main dd,main td{font-size:var(--t-body-size)}
+.k,.kick,p.kick{font-family:"Noto Sans TC",sans-serif!important;font-size:var(--t-eyebrow)!important;font-weight:500!important;letter-spacing:.12em!important}
+small,figcaption{font-size:var(--t-cap)}
+h1,h2,h3{color:var(--t-head,inherit)}
+body{--t-head:var(--t-ink)}
+.band,.seaC,.card.wide{--t-head:currentColor}
+.hero{--t-head:currentColor}
+.hero h1{font-size:clamp(44px,8vw,96px)!important;letter-spacing:.06em!important;line-height:1.2!important}
+/* 內文：全站段落同一大小（隨螢幕等比例） */
+p:not(.kick):not(.ser):not(.fd-c):not(.vlead):not(.vnote):not(.claim):not(.scred):not(.tnote):not(.note):not(.fq-s):not(.lk):not(.cap):not(.addr){font-size:var(--t-body-size)!important}
+/* 說明小字：同一大小 */
+p.ser,p.fd-c,p.vlead,p.vnote,p.claim,p.scred,p.tnote,p.note,p.lk{font-size:var(--t-cap)!important}
