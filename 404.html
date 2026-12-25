@@ -24,7 +24,7 @@ p{font-size:15px;line-height:1.8;color:#D3DBD2;max-width:420px;margin-bottom:28p
 .b2{border:1px solid #F6F5F0;color:#F6F5F0}
 .warn{position:fixed;left:0;right:0;bottom:0;height:var(--warn);background:#0E332D;color:#F6F5F0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(17px,2.4vw,24px);letter-spacing:.12em;white-space:nowrap;border-top:1px solid rgba(246,245,240,.18)}
 </style>
-<link rel="stylesheet" href="/css/type.css"></head>
+<link rel="stylesheet" href="/css/type.css"><style>h1{color:#F6F5F0!important}.warn{position:fixed;left:0;right:0;bottom:0;height:var(--warn);z-index:1000;background:#0E332D;color:#F6F5F0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:calc(var(--warn) * .56);line-height:1;white-space:nowrap;overflow:hidden;border-top:1px solid rgba(246,245,240,.18)}.warn>span{display:inline-block;flex:0 0 auto;width:max-content;transform-origin:center}</style></head>
 <body>
 <img class="logo" src="/img/logo.png" alt="台灣原生藻琴酒">
 <div class="en">Page not found</div>
@@ -35,5 +35,5 @@ p{font-size:15px;line-height:1.8;color:#D3DBD2;max-width:420px;margin-bottom:28p
 <a class="b2" href="/where-to-buy.html">合作體驗與購酒據點</a>
 </div>
 <div class="warn" role="note"><span>禁止酒駕　飲酒過量，有害健康</span></div>
-</body>
+<script>(function(){var w=document.querySelector('.warn'),t=w&&w.querySelector('span');if(!t)return;var n=t.textContent.length;function fit(){w.classList.remove('wrap');t.style.transform='';t.style.letterSpacing='0px';var nat=t.getBoundingClientRect().width,av=w.clientWidth*.92;if(!nat||!av)return;var r=av/nat;if(r<1){if(r>=.36)t.style.transform='scaleX('+r.toFixed(4)+')';else w.classList.add('wrap')}else if(n>1){t.style.letterSpacing=((av-nat)/(n-1)).toFixed(2)+'px'}}fit();window.addEventListener('resize',fit);window.addEventListener('orientationchange',function(){setTimeout(fit,300)});window.addEventListener('load',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script></body>
 </html>
