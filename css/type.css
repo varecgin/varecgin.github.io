@@ -5,17 +5,20 @@
   --t-body:#2C2D2D;  /* 炭黑：內文 */
   --t-moss:#3E5A46;  /* 森林藻綠：眉標、手寫註解 */
   --t-ivory:#F6F5F0; /* 象牙白：深底文字 */
-  --t-h1:clamp(32px, calc(23.09px + 2.286vw), 56px); --t-h2:clamp(26px, calc(20.06px + 1.524vw), 42px); --t-h3:clamp(20px, calc(17.77px + 0.571vw), 26px); --t-h4:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-body-size:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-cap:clamp(13px, calc(12.63px + 0.095vw), 14px); --t-eyebrow:clamp(13px, calc(12.63px + 0.095vw), 14px);
+  --t-h1:clamp(32px, calc(23.09px + 2.286vw), 56px); --t-h2:clamp(26px, calc(20.06px + 1.524vw), 42px); --t-h3:clamp(22px, calc(20.51px + 0.381vw), 26px); --t-h4:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-body-size:clamp(16px, calc(15.26px + 0.190vw), 18px); --t-cap:14px; --t-eyebrow:14px;
 }
+/* Inter 只管英文與數字（U+0020-007E），中文標點仍用思源黑體；SIL OFL 1.1，自家主機 */
+@font-face{font-family:"VG Inter";src:url("../fonts/inter-ascii.woff2") format("woff2");font-weight:100 500;font-style:normal;font-display:swap;unicode-range:U+0020-007E}
+@font-face{font-family:"VG Inter";src:url("../fonts/inter-ascii.woff2") format("woff2");font-weight:700 900;font-style:normal;font-display:swap;unicode-range:U+0020-007E}
 /* 字級隨螢幕寬度等比例放大：手機 390px 到電腦 1440px 之間線性變化，各層級比例固定 */
-body{font-family:"Noto Sans TC",sans-serif}
+body{font-family:"VG Inter","Noto Sans TC",sans-serif}
 h1,h2.h1l{font-family:"Noto Serif TC",serif!important;font-size:var(--t-h1)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.35!important}
 h2:not(.h1l){font-family:"Noto Serif TC",serif!important;font-size:var(--t-h2)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.4!important}
 h3.faqh{font-family:"Noto Serif TC",serif!important;font-size:var(--t-h2)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.4!important}
 h3:not(.faqh){font-family:"Noto Serif TC",serif!important;font-size:var(--t-h3)!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.5!important}
-h4{font-family:"Noto Sans TC",sans-serif!important;font-size:var(--t-h4)!important;font-weight:700!important;letter-spacing:.02em!important;line-height:1.6!important}
+h4{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-size:var(--t-h4)!important;font-weight:700!important;letter-spacing:.02em!important;line-height:1.6!important}
 main p,main li,main dd,main td{font-size:var(--t-body-size)}
-.k,.kick,p.kick{font-family:"Noto Sans TC",sans-serif!important;font-size:var(--t-eyebrow)!important;font-weight:500!important;letter-spacing:.12em!important}
+.k,.kick,p.kick{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-size:var(--t-eyebrow)!important;font-weight:500!important;letter-spacing:.12em!important}
 small,figcaption{font-size:var(--t-cap)}
 h1,h2,h3{color:var(--t-head,inherit)}
 body{--t-head:var(--t-ink)}
@@ -26,3 +29,34 @@ body{--t-head:var(--t-ink)}
 p:not(.kick):not(.ser):not(.fd-c):not(.vlead):not(.vnote):not(.claim):not(.scred):not(.tnote):not(.note):not(.fq-s):not(.lk):not(.cap):not(.addr){font-size:var(--t-body-size)!important}
 /* 說明小字：同一大小 */
 p.ser,p.fd-c,p.vlead,p.vnote,p.claim,p.scred,p.tnote,p.note,p.lk{font-size:var(--t-cap)!important}
+
+/* ── 2026-12-26 依《字體規範 v1.2》補齊 ──
+   Cormorant 只用在 28px 以上；小字英文、壓在照片上的英文改 Inter；思源宋體手機最小 22px，更小的改思源黑體；不用假斜體 */
+.en:not(html):not(body),.bc b i,.dc .no,.dc b i{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-style:normal!important;font-weight:500!important;font-size:14px!important;letter-spacing:.06em!important}
+.hero .en{letter-spacing:.12em!important;text-transform:uppercase;color:#F6F5F0!important;opacity:1!important;text-shadow:0 1px 3px rgba(14,51,45,.75),0 2px 14px rgba(14,51,45,.6)}
+.faqb .qa summary::before,.faqb .qa>p::before{font-family:"VG Inter",sans-serif!important;font-style:normal!important;font-weight:700!important;font-size:16px!important}
+.fq-big,.seaC .no,.onum b{font-weight:500!important}
+.trade .tc b{font-weight:600!important}
+.onum b small{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-style:normal!important;font-size:14px!important;font-weight:400!important}
+.xq blockquote{font-family:"Cormorant Garamond",serif!important;font-style:italic!important;font-weight:500!important;font-size:28px!important;line-height:1.3!important;letter-spacing:.01em!important}
+.h2s{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-size:16px!important;font-weight:400!important;letter-spacing:.04em!important}
+.srs b{font-family:"VG Inter","Noto Sans TC",sans-serif!important;font-weight:500!important}
+.fd-q blockquote{font-size:var(--t-h2)!important;font-weight:700!important}
+.qas .qa summary,#venues .vph2{font-size:var(--t-h3)!important}
+.sp,.spc,.od,.onum span,.nwsL small,.nws small,.vnote,footer .cr,table{font-variant-numeric:tabular-nums}
+/* 放大後的斷行與按鈕寬度 */
+@media(max-width:760px){
+.lineup .ser{letter-spacing:0!important;word-break:keep-all;line-height:1.5}
+.hsub{gap:8px 14px!important}.hsub a{letter-spacing:0!important;font-size:14px!important;white-space:nowrap}
+#venues h3 .en{display:block;margin:2px 0 0!important}
+#venues .vdm .vdmb{gap:6px!important}#venues .vdm .vdmb a{padding-left:8px!important;padding-right:8px!important;letter-spacing:0!important;gap:5px!important}
+#venues .vlk{gap:4px 12px!important}#venues .vlk a{letter-spacing:0!important;gap:4px!important}
+#venues .vlk .ico,#venues .vdm .vdmb .ico{margin:0!important}#venues .vlk a>span:not(.ico),#venues .vdm .vdmb a>span:not(.ico){margin:0!important;padding:0!important;letter-spacing:0!important}
+.qas .qa summary{letter-spacing:0!important;padding-right:26px!important;text-wrap:pretty}
+.serve .sv span{letter-spacing:0!important}
+.onum em.od{letter-spacing:0!important}
+}
+#venues .vmore .vt b{-webkit-line-clamp:3!important;letter-spacing:0!important}
+@media(max-width:385px){#venues .vdm .vdmb{flex-wrap:wrap!important}}
+@media(max-width:760px){#venues .vc .vlk{gap:2px 8px!important}#venues .vc .vlk a{gap:3px!important;white-space:nowrap}#venues .vc .vlk a,#venues .vc .vlk a *{letter-spacing:0!important}#venues .vc .vlk .ico{width:13px!important;height:13px!important}#venues h3 .en{opacity:1!important;color:rgba(246,245,240,.72)!important}}
+@media(max-width:760px){#terroir .cap{letter-spacing:.04em!important;white-space:nowrap}}
